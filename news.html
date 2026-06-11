@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Modern Academy News - Latest updates, events, and announcements from our school">
+    <title>News & Updates - Modern Academy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/styles-extended.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h1>Modern Academy</h1>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="news.html" class="active">News</a></li>
+                    <li><a href="teachers.html">Faculty</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>News & Updates</h1>
+            <p>Stay informed with latest events and announcements</p>
+        </div>
+    </section>
+
+    <!-- News Filter -->
+    <section class="news-filter-section">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All News</button>
+                <button class="filter-btn" data-filter="event">Events</button>
+                <button class="filter-btn" data-filter="achievement">Achievements</button>
+                <button class="filter-btn" data-filter="education">Education</button>
+                <button class="filter-btn" data-filter="announcement">Announcements</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Grid -->
+    <section class="news-content">
+        <div class="container">
+            <div class="news-grid-large">
+                <article class="news-card-large" data-category="event" data-aos="fade-up">
+                    <div class="news-image-large">
+                        <span class="news-category-badge">Event</span>
+                    </div>
+                    <div class="news-details">
+                        <p class="news-date"><i class="fas fa-calendar"></i> June 15, 2026</p>
+                        <h3>Annual Inter-School Sports Festival</h3>
+                        <p>Modern Academy hosts a spectacular three-day sports festival bringing together schools from the region. Events include cricket, basketball, volleyball, athletics, and more.</p>
+                        <div class="news-meta">
+                            <span><i class="fas fa-user"></i> 500+ Participants</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Main Campus</span>
+                        </div>
+                        <a href="#" class="read-more">Read Full Story <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="news-card-large" data-category="achievement" data-aos="fade-up" data-aos-delay="100">
+                    <div class="news-image-large">
+                        <span class="news-category-badge">Achievement</span>
+                    </div>
+                    <div class="news-details">
+                        <p class="news-date"><i class="fas fa-calendar"></i> June 10, 2026</p>
+                        <h3>Students Excel in National Science Olympiad</h3>
+                        <p>Our students brought home 5 gold medals and 8 silver medals from the National Science Olympiad. This showcases the excellence of our STEM education program.</p>
+                        <div class="news-meta">
+                            <span><i class="fas fa-medal"></i> 13 Total Medals</span>
+                            <span><i class="fas fa-trophy"></i> National Competition</span>
+                        </div>
+                        <a href="#" class="read-more">Read Full Story <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="news-card-large" data-category="education" data-aos="fade-up" data-aos-delay="200">
+                    <div class="news-image-large">
+                        <span class="news-category-badge">Education</span>
+                    </div>
+                    <div class="news-details">
+                        <p class="news-date"><i class="fas fa-calendar"></i> June 5, 2026</p>
+                        <h3>New AI Lab Inaugurated for Advanced Learning</h3>
+                        <p>Modern Academy inaugurates a state-of-the-art Artificial Intelligence laboratory with industry-grade equipment and advanced software tools for student research.</p>
+                        <div class="news-meta">
+                            <span><i class="fas fa-laptop"></i> 50 Workstations</span>
+                            <span><i class="fas fa-star"></i> Industry Standard</span>
+                        </div>
+                        <a href="#" class="read-more">Read Full Story <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="news-card-large" data-category="announcement" data-aos="fade-up" data-aos-delay="300">
+                    <div class="news-image-large">
+                        <span class="news-category-badge">Announcement</span>
+                    </div>
+                    <div class="news-details">
+                        <p class="news-date"><i class="fas fa-calendar"></i> June 1, 2026</p>
+                        <h3>Summer Internship Program Now Open for Applications</h3>
+                        <p>Modern Academy is proud to announce its Summer Internship Program with leading companies in technology, finance, healthcare, and media sectors.</p>
+                        <div class="news-meta">
+                            <span><i class="fas fa-building"></i> 15 Partner Companies</span>
+                            <span><i class="fas fa-users"></i> 100 Positions Available</span>
+                        </div>
+                        <a href="#" class="read-more">Read Full Story <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="news-card-large" data-category="event" data-aos="fade-up" data-aos-delay="100">
+                    <div class="news-image-large">
+                        <span class="news-category-badge">Event</span>
+                    </div>
+                    <div class="news-details">
+                        <p class="news-date"><i class="fas fa-calendar"></i> May 28, 2026</p>
+                        <h3>Tech Summit 2026 - Industry Leaders Visit Campus</h3>
+                        <p>Leading technology innovators and entrepreneurs visited our campus for an interactive Tech Summit, sharing insights on emerging technologies and career opportunities.</p>
+                        <div class="news-meta">
+                            <span><i class="fas fa-user-tie"></i> 10 Industry Experts</span>
+                            <span><i class="fas fa-graduation-cap"></i> 1000+ Students</span>
+                        </div>
+                        <a href="#" class="read-more">Read Full Story <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="news-card-large" data-category="education" data-aos="fade-up" data-aos-delay="200">
+                    <div class="news-image-large">
+                        <span class="news-category-badge">Education</span>
+                    </div>
+                    <div class="news-details">
+                        <p class="news-date"><i class="fas fa-calendar"></i> May 22, 2026</p>
+                        <h3>International Exchange Program Expands</h3>
+                        <p>Modern Academy announces expansion of its international exchange program with partnerships in 12 new countries across Europe, Asia, and North America.</p>
+                        <div class="news-meta">
+                            <span><i class="fas fa-globe"></i> 12 New Countries</span>
+                            <span><i class="fas fa-plane"></i> 50+ Student Positions</span>
+                        </div>
+                        <a href="#" class="read-more">Read Full Story <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pagination -->
+    <section class="pagination-section">
+        <div class="container">
+            <div class="pagination">
+                <a href="news.html" class="prev"><i class="fas fa-chevron-left"></i> Previous</a>
+                <button class="page-num active">1</button>
+                <button class="page-num">2</button>
+                <button class="page-num">3</button>
+                <span class="page-dots">...</span>
+                <button class="page-num">5</button>
+                <a href="news.html" class="next">Next <i class="fas fa-chevron-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-graduation-cap"></i> Modern Academy</h3>
+                    <p>Dedicated to providing world-class education and fostering the next generation of leaders.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://twitter.com" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
+                        <a href="https://instagram.com" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                        <a href="https://linkedin.com" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="news.html">News</a></li>
+                        <li><a href="teachers.html">Faculty</a></li>
+                        <li><a href="admissions.html">Admissions</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Programs</h4>
+                    <ul>
+                        <li><a href="courses.html">Science</a></li>
+                        <li><a href="courses.html">Technology</a></li>
+                        <li><a href="courses.html">Arts</a></li>
+                        <li><a href="courses.html">Commerce</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Education Avenue, Academic City, State 12345</p>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@modernacademy.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Modern Academy. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="contact.html">Privacy Policy</a>
+                    <a href="about.html">Terms & Conditions</a>
+                    <a href="index.html">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/animations.js"></script>
+    <script>
+        // News Filter Functionality
+        document.querySelectorAll('.filter-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const filter = this.dataset.filter;
+                
+                // Update active button
+                document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+                this.classList.add('active');
+
+                // Filter news cards
+                document.querySelectorAll('.news-card-large').forEach(card => {
+                    if (filter === 'all' || card.dataset.category === filter) {
+                        card.style.display = 'block';
+                        card.style.animation = 'fadeIn 0.3s ease-in';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

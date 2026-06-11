@@ -1,0 +1,443 @@
+/* ====================
+   Responsive Design
+   ==================== */
+
+/* Tablets */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    /* Navigation */
+    .nav-menu {
+        position: absolute;
+        top: 70px;
+        left: -100%;
+        flex-direction: column;
+        background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+        width: 100%;
+        text-align: center;
+        transition: 0.3s;
+        gap: 0;
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+
+    .nav-menu li {
+        padding: 1rem 0;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .hamburger.active span:nth-child(1) {
+        transform: rotate(-45deg) translate(-10px, 10px);
+    }
+
+    .hamburger.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .hamburger.active span:nth-child(3) {
+        transform: rotate(45deg) translate(-10px, -10px);
+    }
+
+    /* Hero */
+    .hero {
+        padding: 5rem 2rem;
+    }
+
+    .hero-content h1 {
+        font-size: 2.3rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.2rem;
+    }
+
+    .hero-buttons {
+        gap: 0.8rem;
+    }
+
+    .btn {
+        padding: 0.8rem 1.5rem;
+        font-size: 0.95rem;
+    }
+
+    /* Features */
+    .section-header h2 {
+        font-size: 2rem;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Stats */
+    .stats .container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /* Contact */
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    /* Footer */
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+}
+
+/* Mobile Phones */
+@media (max-width: 480px) {
+    body {
+        font-size: 14px;
+    }
+
+    .container {
+        padding: 0 10px;
+    }
+
+    .logo h1 {
+        font-size: 1.2rem;
+    }
+
+    /* Hero */
+    .hero {
+        padding: 3rem 1rem;
+    }
+
+    .hero-content h1 {
+        font-size: 1.6rem;
+        margin-bottom: 0.8rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+
+    .hero-description {
+        font-size: 0.9rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+
+    .btn {
+        padding: 0.7rem 1.2rem;
+        font-size: 0.85rem;
+        width: 100%;
+    }
+
+    /* Features */
+    .features {
+        padding: 2.5rem 1rem;
+    }
+
+    .section-header h2 {
+        font-size: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .section-header p {
+        font-size: 0.95rem;
+    }
+
+    .feature-card {
+        padding: 1.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .feature-icon {
+        font-size: 2.5rem;
+    }
+
+    .feature-card h3 {
+        font-size: 1rem;
+    }
+
+    .feature-card p {
+        font-size: 0.85rem;
+    }
+
+    /* Stats */
+    .stats {
+        padding: 2rem 1rem;
+    }
+
+    .stats .container {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .stat-item h3 {
+        font-size: 1.8rem;
+    }
+
+    .stat-item p {
+        font-size: 0.85rem;
+    }
+
+    /* CTA */
+    .cta {
+        padding: 2rem 1rem;
+    }
+
+    .cta h2 {
+        font-size: 1.3rem;
+    }
+
+    .cta p {
+        font-size: 0.9rem;
+    }
+
+    /* Page Header */
+    .page-header {
+        padding: 2rem 1rem;
+        font-size: 1.5rem;
+    }
+
+    /* About */
+    .about-content {
+        padding: 1.5rem;
+    }
+
+    .about-intro h2,
+    .about-section h2,
+    .team-section h2,
+    .achievements h2 {
+        font-size: 1.3rem;
+        margin-bottom: 1rem;
+    }
+
+    .about-intro p,
+    .about-section p {
+        font-size: 0.9rem;
+    }
+
+    .values-list li {
+        padding: 0.5rem 0;
+        padding-left: 1.5rem;
+        font-size: 0.85rem;
+    }
+
+    .member-avatar {
+        font-size: 2rem;
+    }
+
+    .team-member h3 {
+        font-size: 0.95rem;
+    }
+
+    .team-member p {
+        font-size: 0.8rem;
+    }
+
+    /* Courses */
+    .courses-filter {
+        padding: 1.5rem;
+    }
+
+    .filter-buttons {
+        flex-wrap: wrap;
+        gap: 0.4rem;
+    }
+
+    .filter-btn {
+        padding: 0.35rem 0.7rem;
+        font-size: 0.75rem;
+    }
+
+    .courses-content {
+        padding: 1.5rem;
+    }
+
+    .courses-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .course-card {
+        padding: 1rem;
+    }
+
+    .course-header h3 {
+        font-size: 1rem;
+    }
+
+    .course-description {
+        font-size: 0.85rem;
+    }
+
+    .course-btn {
+        padding: 0.5rem;
+        font-size: 0.85rem;
+    }
+
+    /* Contact */
+    .contact-content {
+        padding: 1.5rem;
+    }
+
+    .contact-info h2 {
+        font-size: 1.3rem;
+    }
+
+    .contact-info > p {
+        font-size: 0.9rem;
+    }
+
+    .info-item {
+        padding: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .info-item h3 {
+        font-size: 0.95rem;
+    }
+
+    .info-item p {
+        font-size: 0.85rem;
+    }
+
+    .social-icons {
+        gap: 0.8rem;
+    }
+
+    .social-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 0.8rem;
+    }
+
+    .contact-form-wrapper {
+        padding: 1.5rem;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .form-group {
+        margin-bottom: 0;
+    }
+
+    .form-group label {
+        font-size: 0.85rem;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 0.75rem;
+        font-size: 0.9rem;
+    }
+
+    .submit-btn {
+        padding: 0.8rem;
+        font-size: 0.9rem;
+    }
+
+    /* Map */
+    .map-section {
+        padding: 1.5rem;
+    }
+
+    .map-section h2 {
+        font-size: 1.3rem;
+    }
+
+    .map-placeholder {
+        padding: 1.5rem;
+        min-height: 200px;
+    }
+
+    /* Footer */
+    footer {
+        padding: 2rem 1rem 1rem;
+    }
+
+    .footer-section h4 {
+        font-size: 0.95rem;
+    }
+
+    .footer-section p,
+    .footer-section a {
+        font-size: 0.85rem;
+    }
+
+    .footer-bottom {
+        font-size: 0.8rem;
+    }
+}
+
+/* Extra Small Devices */
+@media (max-width: 320px) {
+    .hero-content h2 {
+        font-size: 1.2rem;
+    }
+
+    .feature-icon {
+        font-size: 2rem;
+    }
+
+    .stat-item h3 {
+        font-size: 1.5rem;
+    }
+
+    .course-category {
+        font-size: 0.7rem;
+        padding: 0.2rem 0.6rem;
+    }
+}
+
+/* Large Screens */
+@media (min-width: 1200px) {
+    .container {
+        max-width: 1200px;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .courses-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .team-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Print Styles */
+@media print {
+    .navbar,
+    footer,
+    .hamburger {
+        display: none;
+    }
+
+    body {
+        background: white;
+    }
+
+    .container {
+        max-width: 100%;
+    }
+}

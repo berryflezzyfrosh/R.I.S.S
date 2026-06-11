@@ -1,0 +1,769 @@
+/* ============================================
+   PROFESSIONAL STYLES EXTENSION
+   Additional styles for news, faculty, admissions
+   ============================================ */
+
+/* ============================================
+   PAGE HEADER
+   ============================================ */
+
+.page-header {
+    background: var(--gradient-primary);
+    color: var(--white);
+    padding: 4rem var(--spacing-lg);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.page-header::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+    border-radius: 50%;
+}
+
+.page-header h1 {
+    color: var(--white);
+    font-size: 3rem;
+    margin-bottom: var(--spacing-md);
+    position: relative;
+    z-index: 1;
+}
+
+.page-header p {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1.2rem;
+    position: relative;
+    z-index: 1;
+}
+
+/* ============================================
+   FILTER BUTTONS
+   ============================================ */
+
+.news-filter-section,
+.faculty-filter-section {
+    padding: var(--spacing-3xl) 0;
+    background: var(--light-bg);
+    border-bottom: 1px solid var(--light-border);
+}
+
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-md);
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 0.75rem 1.5rem;
+    border: 2px solid var(--light-border);
+    background: var(--white);
+    color: var(--dark-text);
+    border-radius: var(--radius-full);
+    cursor: pointer;
+    font-weight: 600;
+    transition: all var(--transition-base);
+    font-size: 0.95rem;
+}
+
+.filter-btn:hover {
+    border-color: var(--primary-blue);
+    color: var(--primary-blue);
+}
+
+.filter-btn.active {
+    background: var(--primary-blue);
+    color: var(--white);
+    border-color: var(--primary-blue);
+}
+
+/* ============================================
+   NEWS CONTENT SECTION
+   ============================================ */
+
+.news-content {
+    padding: var(--spacing-4xl) 0;
+    background: var(--white);
+}
+
+.news-grid-large {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: var(--spacing-2xl);
+}
+
+.news-card-large {
+    background: var(--white);
+    border-radius: var(--radius-2xl);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-base);
+    border: 1px solid var(--light-border);
+    display: grid;
+    grid-template-rows: auto 1fr;
+    height: 100%;
+}
+
+.news-card-large:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-xl);
+}
+
+.news-image-large {
+    height: 220px;
+    background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+    position: relative;
+    overflow: hidden;
+}
+
+.news-category-badge {
+    position: absolute;
+    top: var(--spacing-md);
+    right: var(--spacing-md);
+    background: var(--accent-gold);
+    color: var(--white);
+    padding: var(--spacing-sm) var(--spacing-md);
+    border-radius: var(--radius-full);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.news-details {
+    padding: var(--spacing-lg);
+    display: flex;
+    flex-direction: column;
+}
+
+.news-date {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    color: var(--medium-text);
+    font-size: 0.9rem;
+    margin-bottom: var(--spacing-md) !important;
+}
+
+.news-details h3 {
+    font-size: 1.4rem;
+    margin-bottom: var(--spacing-md);
+    color: var(--dark-text);
+    line-height: 1.4;
+}
+
+.news-details p {
+    flex-grow: 1;
+    margin-bottom: var(--spacing-md);
+    color: var(--medium-text);
+    line-height: 1.7;
+}
+
+.news-meta {
+    display: flex;
+    gap: var(--spacing-lg);
+    flex-wrap: wrap;
+    margin-bottom: var(--spacing-md);
+    font-size: 0.9rem;
+    color: var(--medium-text);
+}
+
+.news-meta span {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+}
+
+/* ============================================
+   PAGINATION
+   ============================================ */
+
+.pagination-section {
+    padding: var(--spacing-2xl) 0;
+    background: var(--light-bg);
+    border-top: 1px solid var(--light-border);
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: var(--spacing-sm);
+    flex-wrap: wrap;
+}
+
+.pagination a,
+.pagination button {
+    min-width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--light-border);
+    background: var(--white);
+    color: var(--dark-text);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    font-weight: 600;
+    transition: all var(--transition-base);
+    text-decoration: none;
+}
+
+.pagination button {
+    padding: 0 0.5rem;
+}
+
+.pagination a:hover,
+.pagination button:hover {
+    border-color: var(--primary-blue);
+    color: var(--primary-blue);
+}
+
+.pagination button.active {
+    background: var(--primary-blue);
+    color: var(--white);
+    border-color: var(--primary-blue);
+}
+
+.page-dots {
+    color: var(--medium-text);
+    font-weight: 600;
+}
+
+/* ============================================
+   FACULTY SECTION
+   ============================================ */
+
+.faculty-section {
+    padding: var(--spacing-4xl) 0;
+    background: var(--white);
+}
+
+.faculty-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: var(--spacing-2xl);
+}
+
+.faculty-card {
+    background: var(--white);
+    border-radius: var(--radius-2xl);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-base);
+    border: 1px solid var(--light-border);
+}
+
+.faculty-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-xl);
+}
+
+.faculty-image {
+    height: 200px;
+    background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.avatar-placeholder {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 2rem;
+    color: var(--primary-blue);
+    box-shadow: var(--shadow-lg);
+}
+
+.avatar-placeholder.science {
+    color: #059669;
+    background: #ecfdf5;
+}
+
+.avatar-placeholder.technology {
+    color: #2563eb;
+    background: #eff6ff;
+}
+
+.avatar-placeholder.arts {
+    color: #d97706;
+    background: #fffbeb;
+}
+
+.avatar-placeholder.commerce {
+    color: #7c3aed;
+    background: #f5f3ff;
+}
+
+.avatar-placeholder.administration {
+    color: #dc2626;
+    background: #fef2f2;
+}
+
+.faculty-hover-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity var(--transition-base);
+}
+
+.faculty-card:hover .faculty-hover-overlay {
+    opacity: 1;
+}
+
+.social-links-faculty {
+    display: flex;
+    gap: var(--spacing-md);
+}
+
+.social-links-faculty a {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: var(--accent-gold);
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all var(--transition-base);
+}
+
+.social-links-faculty a:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg);
+}
+
+.faculty-info {
+    padding: var(--spacing-lg);
+}
+
+.faculty-info h3 {
+    font-size: 1.3rem;
+    margin-bottom: var(--spacing-sm);
+    color: var(--dark-text);
+}
+
+.faculty-title {
+    color: var(--primary-blue);
+    font-weight: 700;
+    font-size: 0.95rem;
+    margin-bottom: var(--spacing-sm) !important;
+}
+
+.faculty-qualification {
+    color: var(--medium-text);
+    font-size: 0.9rem;
+    margin-bottom: var(--spacing-md) !important;
+    font-style: italic;
+}
+
+.faculty-bio {
+    color: var(--medium-text);
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: var(--spacing-md) !important;
+}
+
+.faculty-badges {
+    display: flex;
+    gap: var(--spacing-sm);
+    flex-wrap: wrap;
+}
+
+.badge {
+    display: inline-block;
+    background: var(--light-bg);
+    color: var(--primary-blue);
+    padding: 0.35rem 0.75rem;
+    border-radius: var(--radius-full);
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+/* ============================================
+   ADMISSION DETAILS SECTION
+   ============================================ */
+
+.admission-details-section {
+    padding: var(--spacing-4xl) 0;
+    background: var(--white);
+}
+
+.process-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--spacing-2xl);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.process-card-detailed {
+    background: linear-gradient(135deg, var(--light-bg), var(--white));
+    padding: var(--spacing-2xl);
+    border-radius: var(--radius-2xl);
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-base);
+    border-left: 4px solid var(--primary-blue);
+    position: relative;
+}
+
+.process-card-detailed:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-xl);
+    border-left-color: var(--accent-gold);
+}
+
+.process-icon {
+    font-size: 2.5rem;
+    color: var(--primary-blue);
+    margin-bottom: var(--spacing-md);
+}
+
+.process-card-detailed h3 {
+    font-size: 1.4rem;
+    margin-bottom: var(--spacing-md);
+}
+
+.process-card-detailed ul {
+    list-style: none;
+    margin: var(--spacing-md) 0;
+    padding: 0;
+}
+
+.process-card-detailed li {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-sm);
+    color: var(--medium-text);
+}
+
+.process-card-detailed li::before {
+    content: '✓';
+    color: var(--success-green);
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+/* ============================================
+   REQUIREMENTS SECTION
+   ============================================ */
+
+.requirements-section {
+    padding: var(--spacing-4xl) 0;
+    background: var(--light-bg);
+}
+
+.requirements-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-2xl);
+}
+
+.requirement-card {
+    background: var(--white);
+    padding: var(--spacing-2xl);
+    border-radius: var(--radius-2xl);
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-base);
+}
+
+.requirement-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.requirement-card h3 {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    font-size: 1.3rem;
+    margin-bottom: var(--spacing-md);
+    color: var(--dark-text);
+}
+
+.requirement-card i {
+    font-size: 1.8rem;
+    color: var(--primary-blue);
+}
+
+.requirement-card ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.requirement-card li {
+    padding: 0.5rem 0;
+    color: var(--medium-text);
+    border-bottom: 1px solid var(--light-border);
+}
+
+.requirement-card li:last-child {
+    border-bottom: none;
+}
+
+/* ============================================
+   FEES & SCHOLARSHIPS SECTION
+   ============================================ */
+
+.fees-section,
+.scholarships-section {
+    padding: var(--spacing-4xl) 0;
+}
+
+.fees-section {
+    background: var(--white);
+}
+
+.scholarships-section {
+    background: var(--light-bg);
+}
+
+.fees-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-2xl);
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.fee-card {
+    background: var(--white);
+    padding: var(--spacing-2xl);
+    border-radius: var(--radius-2xl);
+    box-shadow: var(--shadow-md);
+    border: 2px solid var(--light-border);
+    transition: all var(--transition-base);
+    position: relative;
+}
+
+.fee-card.featured {
+    transform: scale(1.05);
+    border-color: var(--primary-blue);
+    box-shadow: var(--shadow-xl);
+}
+
+.fee-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+}
+
+.fee-card.featured:hover {
+    transform: scale(1.05) translateY(-8px);
+}
+
+.ribbon {
+    position: absolute;
+    top: 20px;
+    right: -5px;
+    background: var(--accent-gold);
+    color: var(--white);
+    padding: 0.5rem 2rem;
+    font-weight: 700;
+    font-size: 0.8rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.fee-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: var(--spacing-md);
+    color: var(--dark-text);
+}
+
+.fee-amount {
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--primary-blue);
+    margin-bottom: var(--spacing-md);
+}
+
+.fee-card ul {
+    list-style: none;
+    margin: var(--spacing-md) 0;
+    padding: 0;
+}
+
+.fee-card li {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-sm) 0;
+    color: var(--medium-text);
+    border-bottom: 1px solid var(--light-border);
+}
+
+.fee-card li::before {
+    content: '•';
+    color: var(--primary-blue);
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.fee-card li:last-child {
+    border-bottom: none;
+}
+
+.fee-note {
+    margin-top: var(--spacing-md) !important;
+    font-size: 0.9rem;
+    font-style: italic;
+    color: var(--medium-text);
+}
+
+.scholarships-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--spacing-2xl);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.scholarship-card {
+    background: var(--white);
+    padding: var(--spacing-2xl);
+    border-radius: var(--radius-2xl);
+    text-align: center;
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-base);
+}
+
+.scholarship-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-xl);
+}
+
+.scholarship-icon {
+    font-size: 3rem;
+    color: var(--primary-blue);
+    margin-bottom: var(--spacing-md);
+}
+
+.scholarship-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: var(--spacing-sm);
+}
+
+.scholarship-amount {
+    color: var(--accent-gold);
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-bottom: var(--spacing-md) !important;
+}
+
+.scholarship-card ul {
+    list-style: none;
+    margin: var(--spacing-md) 0;
+    padding: 0;
+    text-align: left;
+}
+
+.scholarship-card li {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-sm) 0;
+    color: var(--medium-text);
+    font-size: 0.95rem;
+}
+
+.scholarship-card li::before {
+    content: '✓';
+    color: var(--success-green);
+    font-weight: 700;
+}
+
+/* ============================================
+   FAQ SECTION
+   ============================================ */
+
+.faq-section {
+    padding: var(--spacing-4xl) 0;
+    background: var(--white);
+}
+
+.faq-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: var(--spacing-2xl);
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    background: linear-gradient(135deg, var(--light-bg), var(--white));
+    padding: var(--spacing-2xl);
+    border-radius: var(--radius-lg);
+    border-left: 4px solid var(--primary-blue);
+    transition: all var(--transition-base);
+}
+
+.faq-item:hover {
+    border-left-color: var(--accent-gold);
+    box-shadow: var(--shadow-md);
+}
+
+.faq-item h4 {
+    color: var(--dark-text);
+    margin-bottom: var(--spacing-md);
+    font-size: 1.1rem;
+}
+
+.faq-item p {
+    color: var(--medium-text);
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* ============================================
+   RESPONSIVE ANIMATIONS FOR NEW SECTIONS
+   ============================================ */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+[data-aos] {
+    opacity: 0;
+}
+
+[data-aos].aos-animate {
+    opacity: 1;
+}
+
+/* ============================================
+   UTILITY STYLES FOR NEW COMPONENTS
+   ============================================ */
+
+.container-section {
+    padding: var(--spacing-3xl) 0;
+}
+
+.grid-animate {
+    animation: fadeIn 0.6s ease-out forwards;
+}

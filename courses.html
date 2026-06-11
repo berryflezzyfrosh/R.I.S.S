@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - Modern Academy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <h1>Modern Academy</h1>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="courses.html" class="active">Courses</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="teachers.html">Faculty</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h2>Our Courses</h2>
+    </section>
+
+    <!-- Courses Filter -->
+    <section class="courses-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Courses</button>
+                <button class="filter-btn" data-filter="science">Science</button>
+                <button class="filter-btn" data-filter="technology">Technology</button>
+                <button class="filter-btn" data-filter="arts">Arts</button>
+                <button class="filter-btn" data-filter="commerce">Commerce</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Grid -->
+    <section class="courses-content">
+        <div class="container">
+            <div class="courses-grid">
+                <!-- Science Courses -->
+                <div class="course-card" data-category="science">
+                    <div class="course-header">
+                        <h3>Physics</h3>
+                        <span class="course-category">Science</span>
+                    </div>
+                    <p class="course-description">Master the principles of motion, energy, and forces. From classical mechanics to modern physics.</p>
+                    <div class="course-details">
+                        <span>Duration: 1 Year</span>
+                        <span>Level: Advanced</span>
+                    </div>
+                    <button class="course-btn">Enroll Now</button>
+                </div>
+
+                <div class="course-card" data-category="science">
+                    <div class="course-header">
+                        <h3>Chemistry</h3>
+                        <span class="course-category">Science</span>
+                    </div>
+                    <p class="course-description">Explore the composition, structure, and reactions of matter and substances.</p>
+                    <div class="course-details">
+                        <span>Duration: 1 Year</span>
+                        <span>Level: Advanced</span>
+                    </div>
+                    <button class="course-btn">Enroll Now</button>
+                </div>
+
+                <div class="course-card" data-category="science">
+                    <div class="course-header">
+                        <h3>Biology</h3>
+                        <span class="course-category">Science</span>
+                    </div>
+                    <p class="course-description">Study living organisms and life processes at molecular and cellular levels.</p>
+                    <div class="course-details">
+                        <span>Duration: 1 Year</span>
+                        <span>Level: Advanced</span>
+                    </div>
+                    <button class="course-btn">Enroll Now</button>
+                </div>
+
+                <!-- Technology Courses -->
+                <div class="course-card" data-category="technology">
+                    <div class="course-header">
+                        <h3>Web Development</h3>
+                        <span class="course-category">Technology</span>
+                    </div>
+                    <p class="course-description">Learn HTML, CSS, JavaScript, and modern frameworks to build responsive websites.</p>
+                    <div class="course-details">
+                        <span>Duration: 6 Months</span>
+                        <span>Level: Intermediate</span>
+                    </div>
+                    <button class="course-btn">Enroll Now</button>
+                </div>
+
+                <div class="course-card" data-category="technology">
+                    <div class="course-header">
+                        <h3>Data Science</h3>
+                        <span class="course-category">Technology</span>
+                    </div>
+                    <p class="course-description">Master data analysis, machine learning, and visualization techniques.</p>
+                    <div class="course-details">
+                        <span>Duration: 8 Months</span>
+                        <span>Level: Advanced</span>
+                    </div>
+                    <button class="course-btn">Enroll Now</button>
+                </div>
+
+                <div class="course-card" data-category="technology">
+                    <div class="course-header">
+                        <h3>Artificial Intelligence</h3>
+                        <span class="course-category">Technology</span>
+                    </div>
+                    <p class="course-description">Explore AI algorithms, neural networks, and practical AI applications.</p>
+                    <div class="course-details">
+                        <span>Duration: 1 Year</span>
+                        <span>Level: Advanced</span>
+                    </div>
+                    <button class="course-btn">Enroll Now</button>
+                </div>
+
+                <!-- Arts Courses -->
+                <div class="course-card" data-category="arts">
+                    <div class="course-header">
+                        <h3>Literature</h3>
+                        <span class="course-category">Arts</span>
+                    </div>
+                    <p class="course-description">Analyze classic and contemporary literature across different genres and cultures.</p>
+                    <div class="course-details">
+                        <span>Duration: 1 Year</span>
+                        <span>Level: Intermediate</span>
+                    </div>
+                    <button class="course-btn">Enroll Now</button>
+                </div>
+
+                <div class="course-card" data-category="arts">
+                    <div class="course-header">
+                        <h3>History</h3>
+                        <span class="course-category">Arts</span>
+                    </div>
+                    <p class="course-description">Understand world history, civilizations, and their impact on modern society.</p>
+                    <div class="course-details">
+                        <span>Duration: 1 Year</span>
+                        <span>Level: Intermediate</span>
+                    </div>
+                    <button class="course-btn">Enroll Now</button>
+                </div>
+
+                <!-- Commerce Courses -->
+                <div class="course-card" data-category="commerce">
+                    <div class="course-header">
+                        <h3>Business Management</h3>
+                        <span class="course-category">Commerce</span>
+                    </div>
+                    <p class="course-description">Learn business principles, management strategies, and organizational leadership.</p>
+                    <div class="course-details">
+                        <span>Duration: 1 Year</span>
+                        <span>Level: Intermediate</span>
+                    </div>
+                    <button class="course-btn">Enroll Now</button>
+                </div>
+
+                <div class="course-card" data-category="commerce">
+                    <div class="course-header">
+                        <h3>Accounting & Finance</h3>
+                        <span class="course-category">Commerce</span>
+                    </div>
+                    <p class="course-description">Master financial accounting, auditing, and investment strategies.</p>
+                    <div class="course-details">
+                        <span>Duration: 1 Year</span>
+                        <span>Level: Intermediate</span>
+                    </div>
+                    <button class="course-btn">Enroll Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About</h4>
+                    <p>Modern Academy is dedicated to providing quality education and fostering student success.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="news.html">News</a></li>
+                        <li><a href="teachers.html">Faculty</a></li>
+                        <li><a href="admissions.html">Admissions</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: info@modernacademy.com</p>
+                    <p>Phone: +1 (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Modern Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/navigation.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

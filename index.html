@@ -1,16 +1,375 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title data-default>Vite + React + TS</title>
-    <meta property="og:image" content="https://bolt.new/static/og_default.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://bolt.new/static/og_default.png" />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Modern Academy - Excellence in Education, Innovation in Learning. Discover world-class education with state-of-the-art facilities and expert faculty.">
+    <meta name="keywords" content="school, education, academy, courses, learning, excellence">
+    <meta name="author" content="Modern Academy">
+    <title>Modern Academy - Excellence in Education</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/styles-extended.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h1>Modern Academy</h1>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="teachers.html">Faculty</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Video Background Effect -->
+    <section class="hero" id="hero">
+        <div class="hero-particles"></div>
+        <div class="hero-content">
+            <h1 class="hero-title" data-aos="fade-up">Welcome to Modern Academy</h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="100">Excellence in Education, Innovation in Learning</p>
+            <p class="hero-description" data-aos="fade-up" data-aos-delay="200">Transforming Lives Through Quality Education Since 2001</p>
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="300">
+                <a href="#features" class="btn btn-primary scroll-btn">Explore Programs</a>
+                <a href="admissions.html" class="btn btn-secondary">Apply Now</a>
+            </div>
+            <div class="scroll-indicator">
+                <div class="scroll-arrow">
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Stats Section -->
+    <section class="stats-section" id="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card" data-aos="fade-up">
+                    <div class="stat-icon"><i class="fas fa-users"></i></div>
+                    <h3 class="stat-number">5,000+</h3>
+                    <p class="stat-label">Active Students</p>
+                </div>
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-icon"><i class="fas fa-chalkboard-user"></i></div>
+                    <h3 class="stat-number">150+</h3>
+                    <p class="stat-label">Expert Faculty</p>
+                </div>
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-icon"><i class="fas fa-book"></i></div>
+                    <h3 class="stat-number">75+</h3>
+                    <p class="stat-label">Courses</p>
+                </div>
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-icon"><i class="fas fa-trophy"></i></div>
+                    <h3 class="stat-number">98%</h3>
+                    <p class="stat-label">Success Rate</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section with Advanced Layout -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Why Choose Modern Academy?</h2>
+                <p>We provide world-class education with a focus on student success</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up">
+                    <div class="feature-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Expert Faculty</h3>
+                    <p>Highly qualified educators with advanced degrees and extensive real-world experience.</p>
+                    <a href="teachers.html" class="read-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3>Modern Technology</h3>
+                    <p>State-of-the-art labs, smart classrooms, and AI-powered learning platforms.</p>
+                    <a href="courses.html" class="read-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>Academic Excellence</h3>
+                    <p>Consistently ranking among top schools with exceptional student achievements.</p>
+                    <a href="about.html" class="read-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Global Community</h3>
+                    <p>International partnerships connecting students with a worldwide network.</p>
+                    <a href="admissions.html" class="read-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Student Welfare</h3>
+                    <p>Comprehensive support systems for physical, mental, and emotional wellness.</p>
+                    <a href="about.html" class="read-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="feature-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Career Development</h3>
+                    <p>Dedicated career services and placement opportunities with industry leaders.</p>
+                    <a href="admissions.html" class="read-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section with Carousel -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>What Our Community Says</h2>
+                <p>Real stories from students, parents, and faculty members</p>
+            </div>
+            <div class="testimonials-carousel" data-aos="fade-up">
+                <div class="testimonial-wrapper">
+                    <div class="testimonial-track" id="testimonialTrack">
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"Modern Academy transformed my academic journey. The teachers genuinely care about student success."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">SA</div>
+                                <div>
+                                    <h4>Sarah Anderson</h4>
+                                    <p>Student, Class XII</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"The facilities and teaching methodology are world-class. My son has excelled beyond our expectations."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">JM</div>
+                                <div>
+                                    <h4>John Mitchell</h4>
+                                    <p>Parent</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"Working at Modern Academy has been incredibly fulfilling. The support and resources for educators are outstanding."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">EP</div>
+                                <div>
+                                    <h4>Emily Peterson</h4>
+                                    <p>Faculty Member</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="carousel-btn next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest News Section -->
+    <section class="news-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Latest News & Updates</h2>
+                <p>Stay informed with recent events and announcements</p>
+            </div>
+            <div class="news-grid">
+                <article class="news-card" data-aos="fade-up">
+                    <div class="news-image">
+                        <span class="news-badge">Education</span>
+                    </div>
+                    <div class="news-content">
+                        <h3>New STEM Lab Opens with AI Technology</h3>
+                        <p class="news-meta"><i class="fas fa-calendar"></i> June 10, 2026</p>
+                        <p>Modern Academy inaugurates state-of-the-art STEM facility with cutting-edge AI and robotics...</p>
+                        <a href="news.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="news-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="news-image">
+                        <span class="news-badge">Achievement</span>
+                    </div>
+                    <div class="news-content">
+                        <h3>Students Win International Science Olympiad</h3>
+                        <p class="news-meta"><i class="fas fa-calendar"></i> June 8, 2026</p>
+                        <p>Our talented students brought home gold medals from the International Science Olympiad...</p>
+                        <a href="news.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="news-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="news-image">
+                        <span class="news-badge">Event</span>
+                    </div>
+                    <div class="news-content">
+                        <h3>Annual Graduation Ceremony Celebrates Success</h3>
+                        <p class="news-meta"><i class="fas fa-calendar"></i> June 5, 2026</p>
+                        <p>Over 500 graduates celebrated their achievements in an inspiring ceremony with industry leaders...</p>
+                        <a href="news.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admission Process Section -->
+    <section class="admission-process">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Admission Process</h2>
+                <p>Simple steps to join Modern Academy</p>
+            </div>
+            <div class="process-timeline">
+                <div class="process-step" data-aos="fade-up">
+                    <div class="process-number">1</div>
+                    <h3>Submit Application</h3>
+                    <p>Complete our online application form with required documents</p>
+                </div>
+                <div class="process-step" data-aos="fade-up" data-aos-delay="100">
+                    <div class="process-number">2</div>
+                    <h3>Entrance Exam</h3>
+                    <p>Take our standardized assessment to evaluate academic level</p>
+                </div>
+                <div class="process-step" data-aos="fade-up" data-aos-delay="200">
+                    <div class="process-number">3</div>
+                    <h3>Interview</h3>
+                    <p>Meet with our admission counselor for a personal discussion</p>
+                </div>
+                <div class="process-step" data-aos="fade-up" data-aos-delay="300">
+                    <div class="process-number">4</div>
+                    <h3>Enrollment</h3>
+                    <p>Complete enrollment and start your journey with us</p>
+                </div>
+            </div>
+            <div class="process-cta" data-aos="fade-up">
+                <a href="admissions.html" class="btn btn-primary">Start Your Application</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 data-aos="fade-up">Ready to Transform Your Education?</h2>
+            <p data-aos="fade-up" data-aos-delay="100">Join thousands of successful students who have transformed their lives</p>
+            <div class="cta-buttons" data-aos="fade-up" data-aos-delay="200">
+                <a href="admissions.html" class="btn btn-secondary">Apply Now</a>
+                <a href="contact.html" class="btn btn-outline">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-graduation-cap"></i> Modern Academy</h3>
+                    <p>Dedicated to providing world-class education and fostering the next generation of leaders.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://twitter.com" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
+                        <a href="https://instagram.com" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                        <a href="https://linkedin.com" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="admissions.html">Admissions</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Programs</h4>
+                    <ul>
+                        <li><a href="courses.html">Science</a></li>
+                        <li><a href="courses.html">Technology</a></li>
+                        <li><a href="courses.html">Arts</a></li>
+                        <li><a href="courses.html">Commerce</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Education Avenue, Academic City, State 12345</p>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@modernacademy.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Modern Academy. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="contact.html">Privacy Policy</a>
+                    <a href="about.html">Terms & Conditions</a>
+                    <a href="index.html">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/email.js"></script>
+    <script src="js/script.js"></script>
+</body>
 </html>

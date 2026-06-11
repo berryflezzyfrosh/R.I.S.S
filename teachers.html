@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Modern Academy Faculty - Meet our expert educators and staff members">
+    <title>Faculty & Staff - Modern Academy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/styles-extended.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h1>Modern Academy</h1>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="teachers.html" class="active">Faculty</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Faculty & Staff</h1>
+            <p>Meet our world-class educators and administrators</p>
+        </div>
+    </section>
+
+    <!-- Faculty Department Filter -->
+    <section class="faculty-filter-section">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Faculty</button>
+                <button class="filter-btn" data-filter="science">Science</button>
+                <button class="filter-btn" data-filter="technology">Technology</button>
+                <button class="filter-btn" data-filter="arts">Arts</button>
+                <button class="filter-btn" data-filter="commerce">Commerce</button>
+                <button class="filter-btn" data-filter="administration">Administration</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Faculty Grid -->
+    <section class="faculty-section">
+        <div class="container">
+            <div class="faculty-grid">
+                <!-- Faculty Member 1 -->
+                <div class="faculty-card" data-department="science" data-aos="fade-up">
+                    <div class="faculty-image">
+                        <div class="avatar-placeholder science">DR</div>
+                        <div class="faculty-hover-overlay">
+                            <div class="social-links-faculty">
+                                <a href="#" title="Email"><i class="fas fa-envelope"></i></a>
+                                <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3>Dr. Rachel Murphy</h3>
+                        <p class="faculty-title">Head of Science Department</p>
+                        <p class="faculty-qualification">Ph.D. in Physics</p>
+                        <p class="faculty-bio">Over 20 years of experience in physics education with expertise in quantum mechanics and experimental research.</p>
+                        <div class="faculty-badges">
+                            <span class="badge">Physics</span>
+                            <span class="badge">Research</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Faculty Member 2 -->
+                <div class="faculty-card" data-department="technology" data-aos="fade-up" data-aos-delay="100">
+                    <div class="faculty-image">
+                        <div class="avatar-placeholder technology">PR</div>
+                        <div class="faculty-hover-overlay">
+                            <div class="social-links-faculty">
+                                <a href="#" title="Email"><i class="fas fa-envelope"></i></a>
+                                <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3>Prof. Rajesh Patel</h3>
+                        <p class="faculty-title">Head of Technology Department</p>
+                        <p class="faculty-qualification">M.Tech in Computer Science</p>
+                        <p class="faculty-bio">Specialized in artificial intelligence and machine learning with 15 years in software industry and education.</p>
+                        <div class="faculty-badges">
+                            <span class="badge">AI/ML</span>
+                            <span class="badge">Programming</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Faculty Member 3 -->
+                <div class="faculty-card" data-department="arts" data-aos="fade-up" data-aos-delay="200">
+                    <div class="faculty-image">
+                        <div class="avatar-placeholder arts">EM</div>
+                        <div class="faculty-hover-overlay">
+                            <div class="social-links-faculty">
+                                <a href="#" title="Email"><i class="fas fa-envelope"></i></a>
+                                <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3>Dr. Emily Mitchell</h3>
+                        <p class="faculty-title">Head of English Department</p>
+                        <p class="faculty-qualification">Ph.D. in Literature</p>
+                        <p class="faculty-bio">Expert in contemporary literature and creative writing with published works and international recognition.</p>
+                        <div class="faculty-badges">
+                            <span class="badge">Literature</span>
+                            <span class="badge">Writing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Faculty Member 4 -->
+                <div class="faculty-card" data-department="commerce" data-aos="fade-up" data-aos-delay="300">
+                    <div class="faculty-image">
+                        <div class="avatar-placeholder commerce">SK</div>
+                        <div class="faculty-hover-overlay">
+                            <div class="social-links-faculty">
+                                <a href="#" title="Email"><i class="fas fa-envelope"></i></a>
+                                <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3>Prof. Sanjay Kumar</h3>
+                        <p class="faculty-title">Head of Commerce Department</p>
+                        <p class="faculty-qualification">M.B.A. in Finance</p>
+                        <p class="faculty-bio">Corporate finance expert with 18 years of industry experience at leading multinational companies.</p>
+                        <div class="faculty-badges">
+                            <span class="badge">Finance</span>
+                            <span class="badge">Economics</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Faculty Member 5 -->
+                <div class="faculty-card" data-department="science" data-aos="fade-up" data-aos-delay="100">
+                    <div class="faculty-image">
+                        <div class="avatar-placeholder science">LP</div>
+                        <div class="faculty-hover-overlay">
+                            <div class="social-links-faculty">
+                                <a href="#" title="Email"><i class="fas fa-envelope"></i></a>
+                                <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3>Dr. Lisa Patterson</h3>
+                        <p class="faculty-title">Biology Specialist</p>
+                        <p class="faculty-qualification">Ph.D. in Molecular Biology</p>
+                        <p class="faculty-bio">Renowned researcher in biotechnology with publications in international journals and collaborative research programs.</p>
+                        <div class="faculty-badges">
+                            <span class="badge">Biology</span>
+                            <span class="badge">Research</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Faculty Member 6 -->
+                <div class="faculty-card" data-department="technology" data-aos="fade-up" data-aos-delay="200">
+                    <div class="faculty-image">
+                        <div class="avatar-placeholder technology">AS</div>
+                        <div class="faculty-hover-overlay">
+                            <div class="social-links-faculty">
+                                <a href="#" title="Email"><i class="fas fa-envelope"></i></a>
+                                <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3>Prof. Arjun Singh</h3>
+                        <p class="faculty-title">Cybersecurity Expert</p>
+                        <p class="faculty-qualification">M.Tech in Cybersecurity</p>
+                        <p class="faculty-bio">Information security specialist with certifications and industry experience in protecting digital infrastructure.</p>
+                        <div class="faculty-badges">
+                            <span class="badge">Cybersecurity</span>
+                            <span class="badge">Networking</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Faculty Member 7 -->
+                <div class="faculty-card" data-department="arts" data-aos="fade-up" data-aos-delay="300">
+                    <div class="faculty-image">
+                        <div class="avatar-placeholder arts">JW</div>
+                        <div class="faculty-hover-overlay">
+                            <div class="social-links-faculty">
+                                <a href="#" title="Email"><i class="fas fa-envelope"></i></a>
+                                <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3>Prof. James Wilson</h3>
+                        <p class="faculty-title">History & Geography</p>
+                        <p class="faculty-qualification">M.A. in History</p>
+                        <p class="faculty-bio">Passionate educator specializing in world history and cultural studies with interactive teaching methods.</p>
+                        <div class="faculty-badges">
+                            <span class="badge">History</span>
+                            <span class="badge">Geography</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Faculty Member 8 -->
+                <div class="faculty-card" data-department="administration" data-aos="fade-up" data-aos-delay="100">
+                    <div class="faculty-image">
+                        <div class="avatar-placeholder administration">AK</div>
+                        <div class="faculty-hover-overlay">
+                            <div class="social-links-faculty">
+                                <a href="#" title="Email"><i class="fas fa-envelope"></i></a>
+                                <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faculty-info">
+                        <h3>Dr. Amanda King</h3>
+                        <p class="faculty-title">Principal & Director</p>
+                        <p class="faculty-qualification">Ph.D. in Education</p>
+                        <p class="faculty-bio">Visionary leader with 25+ years in educational administration and institutional development strategy.</p>
+                        <div class="faculty-badges">
+                            <span class="badge">Administration</span>
+                            <span class="badge">Leadership</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-graduation-cap"></i> Modern Academy</h3>
+                    <p>Dedicated to providing world-class education and fostering the next generation of leaders.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="admissions.html">Admissions</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Programs</h4>
+                    <ul>
+                        <li><a href="courses.html">Science</a></li>
+                        <li><a href="courses.html">Technology</a></li>
+                        <li><a href="courses.html">Arts</a></li>
+                        <li><a href="courses.html">Commerce</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Education Avenue, Academic City, State 12345</p>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@modernacademy.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Modern Academy. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/animations.js"></script>
+    <script>
+        // Faculty Filter Functionality
+        document.querySelectorAll('.filter-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const filter = this.dataset.filter;
+                
+                // Update active button
+                document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+                this.classList.add('active');
+
+                // Filter faculty cards
+                document.querySelectorAll('.faculty-card').forEach(card => {
+                    if (filter === 'all' || card.dataset.department === filter) {
+                        card.style.display = 'block';
+                        card.style.animation = 'fadeIn 0.3s ease-in';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
