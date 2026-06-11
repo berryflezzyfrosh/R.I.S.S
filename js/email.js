@@ -5,7 +5,7 @@
 // Initialize EmailJS
 // NOTE: Replace 'YOUR_SERVICE_ID' with your actual EmailJS Service ID
 // Get this from: https://dashboard.emailjs.com/
-const EMAILJS_SERVICE_ID = 'service_ztwhp6c';
+const EMAILJS_SERVICE_ID = 'service_barrycourage';
 const EMAILJS_TEMPLATE_ID = 'template_85d0fnl';
 const EMAILJS_PUBLIC_KEY = 'qm0Lq5Mc9JfATqPJa';
 
