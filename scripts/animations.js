@@ -1,0 +1,1 @@
+/* Animations handled in script.js */

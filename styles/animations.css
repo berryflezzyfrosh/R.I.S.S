@@ -1,0 +1,74 @@
+/* ================================================
+   ANIMATIONS CSS
+   ================================================ */
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes slideRight {
+  from { opacity: 0; transform: translateX(-30px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+@keyframes countUp {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* Hero entrance animations */
+.hero-badge { animation: fadeInUp 0.6s ease 0.2s both; }
+.hero h1 { animation: fadeInUp 0.7s ease 0.4s both; }
+.hero-subtitle { animation: fadeInUp 0.7s ease 0.55s both; }
+.hero-location { animation: fadeInUp 0.7s ease 0.65s both; }
+.hero-buttons { animation: fadeInUp 0.7s ease 0.75s both; }
+.hero-stats { animation: fadeInUp 0.7s ease 0.9s both; }
+.hero-scroll { animation: fadeIn 1s ease 1.2s both; }
+
+/* Stat counter pulse on load */
+.stat-number { animation: countUp 0.5s ease; }
+
+/* Feature card hover icon spin */
+.feature-card:hover .feature-icon i {
+  animation: pulse 0.4s ease;
+}
+
+/* Gold shimmer on the nav-apply button */
+.nav-menu a.nav-apply {
+  background-size: 200% auto;
+}
+
+/* Scroll-triggered animations via JS (these classes are toggled) */
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+
+.animate-on-scroll.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger for grids */
+.animate-on-scroll:nth-child(2) { transition-delay: 0.1s; }
+.animate-on-scroll:nth-child(3) { transition-delay: 0.2s; }
+.animate-on-scroll:nth-child(4) { transition-delay: 0.3s; }
+.animate-on-scroll:nth-child(5) { transition-delay: 0.4s; }
+.animate-on-scroll:nth-child(6) { transition-delay: 0.5s; }
